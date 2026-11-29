@@ -18,4 +18,5 @@ RUN chown -R ansible:ansible /home/ansible/.ssh \
 
 RUN mkdir -p /run/sshd
 EXPOSE 22
+LABEL demo.version="v2"
 CMD ["/usr/sbin/sshd", "-D","-e"]
